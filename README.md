@@ -8,16 +8,16 @@ This repository only hosts the **ready-to-install builds**. The source code is k
 
 ## ⬇️ Download
 
-### 🖥️ Windows — Mobile Mouse Setup `v1.4.1`
-[Download MobileMouse-Setup-1.4.1.exe](https://github.com/wic689/MobileMouse-Releases/releases/latest/download/MobileMouse-Setup-1.4.1.exe)
+### 🖥️ Windows — Mobile Mouse Setup `v1.4.2`
+[Download MobileMouse-Setup-1.4.2.exe](https://github.com/wic689/MobileMouse-Releases/releases/latest/download/MobileMouse-Setup-1.4.2.exe)
 
 - Installs for the current user (no admin password needed) to `%LOCALAPPDATA%\Programs\MobileMouse`
 - Node.js is bundled inside — nothing else to install
 - Creates a **Desktop shortcut**, a **Start Menu shortcut**, an optional **"Start with Windows"** task and an **Uninstaller**
 - Windows SmartScreen may warn because the app is not code-signed: click **More info → Run anyway**
 
-### 📱 Android — Mobile Mouse APK `v1.4.1`
-[Download MobileMouse-Android-v1.4.1.apk](https://github.com/wic689/MobileMouse-Releases/releases/latest/download/MobileMouse-Android-v1.4.1.apk)
+### 📱 Android — Mobile Mouse APK `v1.4.2`
+[Download MobileMouse-Android-v1.4.2.apk](https://github.com/wic689/MobileMouse-Releases/releases/latest/download/MobileMouse-Android-v1.4.2.apk)
 
 - Android 8.0+ (apk signed v2 + v3)
 - On the phone: open the downloaded APK → allow **"Install unknown apps"** for the browser → **Install**
@@ -59,14 +59,14 @@ You can also scan the QR code in the PC window with the phone camera to open the
 
 | File | Platform | Size |
 |---|---|---|
-| `MobileMouse-Setup-1.4.1.exe` | Windows 10 / 11 (x64) | 26.8 MB |
-| `MobileMouse-Android-v1.4.1.apk` | Android 8.0+ | 20.6 KB |
+| `MobileMouse-Setup-1.4.2.exe` | Windows 10 / 11 (x64) | 26.8 MB |
+| `MobileMouse-Android-v1.4.2.apk` | Android 8.0+ | 20.6 KB |
 
-### SHA-256 checksums (v1.4.1)
+### SHA-256 checksums (v1.4.2)
 
 ```
-c9bc439dfeaa63aadb983a566443f74c77adf59f37390cf6ad33f4a53aaa2248  MobileMouse-Setup-1.4.1.exe
-67949fdf69b3b993cac9b0098b4efc3f6d241eb5de73d2805df357b53ffaf074  MobileMouse-Android-v1.4.1.apk
+c903a279bc1394325c747e9b2224bc24b86779d0e1d9e5710fe2529443d67dc7  MobileMouse-Setup-1.4.2.exe
+3b03065c30d55c65f5d01edd1bde5aea9fb58aec30b438b623fa4f09cae767b5  MobileMouse-Android-v1.4.2.apk
 ```
 
 ---
